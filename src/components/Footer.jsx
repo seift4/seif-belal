@@ -8,7 +8,7 @@ const Footer = () => {
         const updateClock = () => {
             const now = new Date();
             const options = {
-                timeZone: 'Africa/Cairo',
+                timeZone: 'Africa/Cairo', 
                 hour: '2-digit',
                 minute: '2-digit',
                 second: '2-digit',
